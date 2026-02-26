@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login And Registration</title>
+
+    <!-- Google Font Link-->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> 
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <ul class="links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+            <button class="login-btn">LOGIN</button>
+        </nav>
+    </header>
+
+    <!-- Form -->
+     <div class="overlay">
+
+     </div>
+     <div class="form-popup">
+        <!-- Login Page -->
+        <span class="close-btn material-symbols-rounded">&#10005</span>
+        <div class="form-box login">
+            <div class="form-detail">
+                <h2>Welcome</h2>
+                <p>Please login or register to continue.</p>
+            </div>
+            <div class="form-content">
+                <h2>LOGIN</h2>
+                <form action="#">
+                    <div class="input">
+                        <input type="text" required>
+                        <label>Email</label>
+                    </div>
+                    <div class="input">
+                        <input type="password" required>
+                        <label>Password</label>
+                    </div>
+                    <a href="" class="forgot-pw">Forgot Password?</a>
+                    <button type="submit">Login</button>
+                </form>
+                <div class="bottom-link">
+                    Don't have an account? <a href="#" id="register">Register</a>
+                </div>
+            </div>
+        </div>
+        <!-- Register Page-->
+        <div class="form-box register">
+            <div class="form-detail">
+                <h2>Create Account</h2>
+                <p>Please fill in the details to create your account.</p>
+            </div>
+            <div class="form-content">
+                <h2>REGISTER</h2>
+                <form action="#">
+                    <div class="input">
+                        <input type="text" required>
+                        <label>Enter Your Email</label>
+                    </div>
+                    <div class="input">
+                        <input type="password" required>
+                        <label>Create Password</label>
+                    </div>
+                    <div class="policy">
+                        <input type="checkbox" id="policy">
+                        <label for="policy">
+                            I agree 
+                            <a href="#">the Terms and Conditions</a>
+                        </label>
+                    </div>
+                    <button type="submit">Register</button>
+                </form>
+                <div class="bottom-link">
+                    Already have an account? <a href="#" id="login">Login</a>
+                </div>
+            </div>
+        </div>
+     </div>
+</body>
+</html>
